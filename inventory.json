@@ -1,27 +1,30 @@
 {
   "schemaVersion": 1,
-  "status": "ready for owner publication; not published or release-approved",
+  "status": "published and HTTPS-verified on 14 December 2026; not app-release approval",
   "dataFilesFromCandidate": "9dcb96d8793b3f4a8585ebbb3a9097352d412d448c8df4649f5f04f8e6017fdf",
   "notice": {
     "path": "data/NOTICE.txt",
-    "sha256": "d4c7c6587a5fc397c655e0424725607dcb0030df5ed9455daa08e4091109c085",
-    "source": "config/release/NOTICE.txt as built in the local stage (not yet in an installed candidate)",
+    "sha256": "905331a3cf91958e5b393652261ad16485cb81ef3a620864ca330f75e6358e09",
+    "source": "config/release/NOTICE.txt rendered with the verified download URL for the local iOS refresh",
     "supersedesCandidateNoticeSha256": "59bed2601b3fb665b0a88dfc80054c843b35cb0e3bf330ced9fd4b07af714841"
   },
   "candidateIdentity": "9dcb96d8793b3f4a8585ebbb3a9097352d412d448c8df4649f5f04f8e6017fdf",
   "inputDigest": "fbcec0c90510b8be96b164de5fbb3ac474fdff730a5942fa3d9c4441f17879c0",
-  "publicationUrl": null,
+  "publicationUrl": "https://martiguillot.github.io/nightpath-site/",
   "publicationApproved": true,
-  "published": false,
+  "published": true,
+  "publicationDate": "2026-12-14",
   "privacyPublicationDate": "2026-12-14",
   "publicationPlan": {
     "provider": "GitHub Pages",
     "owner": "MartiGuillot",
     "repository": "nightpath-site",
     "intendedBaseUrl": "https://martiguillot.github.io/nightpath-site/",
-    "repositoryVerified": false,
-    "siteVerified": false,
-    "note": "Owner selected MartiGuillot/nightpath-site on 14 December 2026. This is the intended case-normalized project-site URL, not a verified live site. No account action or publication performed. The outdated Netlify pilot is left untouched."
+    "repositoryVerified": true,
+    "siteVerified": true,
+    "verifiedDate": "2026-12-14",
+    "verifiedSiteChecksumSha256": "3a323c185468508fc2230ccae3198fc967b39cb80e92f24043d2ad75e4c13841",
+    "note": "Published on the owner's personal GitHub account on 14 December 2026, commit af53c7f, Pages main / root. Coordinator HTTPS verification at 13:38 CET confirmed all 22 checksummed entries, all 48 internal links, ES/CA pages, HTTP-to-HTTPS redirect and valid TLS. The ten data files remain exact. The outdated Netlify pilot is left untouched."
   },
   "publicationAssets": [
     {
@@ -56,8 +59,8 @@
     },
     {
       "path": "data/NOTICE.txt",
-      "bytes": 4150,
-      "sha256": "d4c7c6587a5fc397c655e0424725607dcb0030df5ed9455daa08e4091109c085",
+      "bytes": 4132,
+      "sha256": "905331a3cf91958e5b393652261ad16485cb81ef3a620864ca330f75e6358e09",
       "format": "UTF-8 text"
     },
     {
