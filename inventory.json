@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "status": "ready for owner publication; not published or release-approved",
+  "dataFilesFromCandidate": "9dcb96d8793b3f4a8585ebbb3a9097352d412d448c8df4649f5f04f8e6017fdf",
+  "notice": {
+    "path": "data/NOTICE.txt",
+    "sha256": "d4c7c6587a5fc397c655e0424725607dcb0030df5ed9455daa08e4091109c085",
+    "source": "config/release/NOTICE.txt as built in the local stage (not yet in an installed candidate)",
+    "supersedesCandidateNoticeSha256": "59bed2601b3fb665b0a88dfc80054c843b35cb0e3bf330ced9fd4b07af714841"
+  },
+  "candidateIdentity": "9dcb96d8793b3f4a8585ebbb3a9097352d412d448c8df4649f5f04f8e6017fdf",
+  "inputDigest": "fbcec0c90510b8be96b164de5fbb3ac474fdff730a5942fa3d9c4441f17879c0",
+  "publicationUrl": null,
+  "publicationApproved": true,
+  "published": false,
+  "privacyPublicationDate": "2026-12-14",
+  "publicationPlan": {
+    "provider": "GitHub Pages",
+    "owner": "MartiGuillot",
+    "repository": "nightpath-site",
+    "intendedBaseUrl": "https://martiguillot.github.io/nightpath-site/",
+    "repositoryVerified": false,
+    "siteVerified": false,
+    "note": "Owner selected MartiGuillot/nightpath-site on 14 December 2026. This is the intended case-normalized project-site URL, not a verified live site. No account action or publication performed. The outdated Netlify pilot is left untouched."
+  },
+  "publicationAssets": [
+    {
+      "path": "privacy.html",
+      "bytes": 25246,
+      "sha256": "822160f98e481bb8360ec9f8580113021290fb6fb880f2f761ed8eee7ef1b41c"
+    },
+    {
+      "path": "support.html",
+      "bytes": 14547,
+      "sha256": "d0093030c0c2323dbe32414515635c26220e997fd03b477a64883d5e70049fa3"
+    },
+    {
+      "path": "legal-language.js",
+      "bytes": 790,
+      "sha256": "e9d205eb5058660ee5bbf3d048c0e3cb88b28e26cdaab30061299038a136f1be"
+    },
+    {
+      "path": "favicon.svg",
+      "bytes": 351,
+      "sha256": "9f7a5bde4ba0e3852337a6a5419451dcd308ed055c5ef69370af287ee2792f20"
+    }
+  ],
+  "dataFileCount": 10,
+  "dataBytes": 57926447,
+  "files": [
+    {
+      "path": "maps/barcelona.pmtiles",
+      "bytes": 28522900,
+      "sha256": "c3610a138520036edf57178a22f068e6dc35e05cdbd180f6258ad85fd61b71fd",
+      "format": "PMTiles v3"
+    },
+    {
+      "path": "data/NOTICE.txt",
+      "bytes": 4150,
+      "sha256": "d4c7c6587a5fc397c655e0424725607dcb0030df5ed9455daa08e4091109c085",
+      "format": "UTF-8 text"
+    },
+    {
+      "path": "data/barcelona/search.json.gzip",
+      "bytes": 6846570,
+      "sha256": "8783610fc5b5e82d895d3814a13d899acb14352f33be455655bb6cb201b29a8a",
+      "format": "gzip-compressed UTF-8 JSON"
+    },
+    {
+      "path": "data/barcelona/summary.json",
+      "bytes": 17982,
+      "sha256": "bd898ffab7e3ce4565542b7efc2d3d15fd389a23ed10604b70484a5ee9333ba3",
+      "format": "UTF-8 JSON"
+    },
+    {
+      "path": "data/barcelona/graph.json.gzip",
+      "bytes": 21071594,
+      "sha256": "b8ae2df5721eae3795d94a68b528bf993597e2dbb81d84a07928b1007a5e4024",
+      "format": "gzip-compressed UTF-8 JSON"
+    },
+    {
+      "path": "data/barcelona/place-import-report.json",
+      "bytes": 3943,
+      "sha256": "7057e2dd67c61f667df914757d216ceb2cf602edeaea7d41bfb07b9aff416243",
+      "format": "UTF-8 JSON"
+    },
+    {
+      "path": "data/barcelona/places24h-20261209.json.gzip",
+      "bytes": 24130,
+      "sha256": "3590d147b5240b9211b30885dacf15bf1a68f55e6038f30f936204744b5277b7",
+      "format": "gzip-compressed UTF-8 JSON"
+    },
+    {
+      "path": "data/barcelona/transit.json",
+      "bytes": 32821,
+      "sha256": "11e70e0a8baa3ae8885282abaea623ba65546718fcbfb942cd7a0e4d626ffd12",
+      "format": "UTF-8 JSON"
+    },
+    {
+      "path": "data/barcelona/manifest.json",
+      "bytes": 1054,
+      "sha256": "c5ac1accea4d704d49f23e12ec88ae9e60839dedbc7992b7b2cf6578f84ebeaf",
+      "format": "UTF-8 JSON"
+    },
+    {
+      "path": "data/barcelona/cameras.json.gzip",
+      "bytes": 17268,
+      "sha256": "15f1c63333e098e3b180092236e6f02b1b968674768e89ec3f1ad9a813174dda",
+      "format": "gzip-compressed UTF-8 JSON"
+    },
+    {
+      "path": "data/barcelona/lighting.json.gzip",
+      "bytes": 1388185,
+      "sha256": "a25eafb781972511dfe94b23d53ae7e159b84d88175770a741a2019ffe03a752",
+      "format": "gzip-compressed UTF-8 JSON"
+    }
+  ],
+  "licences": [
+    {
+      "path": "licenses/ODbL-1.0.txt",
+      "sourceUrl": "https://opendatacommons.org/licenses/odbl/odbl-10.txt",
+      "sha256": "607680718977f6f6c9607972afd98f208573f19251315ed1362a8589b51beaf5",
+      "unmodifiedDownload": true
+    },
+    {
+      "path": "licenses/CC-BY-4.0.txt",
+      "sourceUrl": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "unmodifiedDownload": true
+    }
+  ],
+  "provenance": {
+    "snapshot": "osm-ed1000c68c7c",
+    "originalGeneratedAt": "2026-10-10T17:01:02.000Z",
+    "mapAndGraphSources": [
+      {
+        "name": "OpenStreetMap contributors",
+        "url": "https://download.bbbike.org/osm/bbbike/Barcelona/Barcelona.osm.pbf",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Pedestrian network, local basemap, mapped lighting, outdoor camera tags, and place pins. No live operational status."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 1",
+        "url": "https://api.openstreetmap.org/api/0.6/way/152819117/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 2",
+        "url": "https://api.openstreetmap.org/api/0.6/way/152819124/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 3",
+        "url": "https://api.openstreetmap.org/api/0.6/way/152819177/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 4",
+        "url": "https://api.openstreetmap.org/api/0.6/way/531949694/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 5",
+        "url": "https://api.openstreetmap.org/api/0.6/way/359110084/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 6",
+        "url": "https://api.openstreetmap.org/api/0.6/way/304014357/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 7",
+        "url": "https://api.openstreetmap.org/api/0.6/way/293103761/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 8",
+        "url": "https://api.openstreetmap.org/api/0.6/way/293103762/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 9",
+        "url": "https://api.openstreetmap.org/api/0.6/way/293103763/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 10",
+        "url": "https://api.openstreetmap.org/api/0.6/way/152835619/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 11",
+        "url": "https://api.openstreetmap.org/api/0.6/way/376732941/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 12",
+        "url": "https://api.openstreetmap.org/api/0.6/way/376732945/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 13",
+        "url": "https://api.openstreetmap.org/api/0.6/way/376732943/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 14",
+        "url": "https://api.openstreetmap.org/api/0.6/way/376732093/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 15",
+        "url": "https://api.openstreetmap.org/api/0.6/way/376732091/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 16",
+        "url": "https://api.openstreetmap.org/api/0.6/way/152835669/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 17",
+        "url": "https://api.openstreetmap.org/api/0.6/way/152835887/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 18",
+        "url": "https://api.openstreetmap.org/api/0.6/way/152836192/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 19",
+        "url": "https://api.openstreetmap.org/api/0.6/way/531945785/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 20",
+        "url": "https://api.openstreetmap.org/api/0.6/way/503750380/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 21",
+        "url": "https://api.openstreetmap.org/api/0.6/way/152835529/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 22",
+        "url": "https://api.openstreetmap.org/api/0.6/way/152835571/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 23",
+        "url": "https://api.openstreetmap.org/api/0.6/way/152835777/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 24",
+        "url": "https://api.openstreetmap.org/api/0.6/way/152835617/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 25",
+        "url": "https://api.openstreetmap.org/api/0.6/way/152835924/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 26",
+        "url": "https://api.openstreetmap.org/api/0.6/way/152835815/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 27",
+        "url": "https://api.openstreetmap.org/api/0.6/way/372367104/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 28",
+        "url": "https://api.openstreetmap.org/api/0.6/way/372367110/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 29",
+        "url": "https://api.openstreetmap.org/api/0.6/way/372367134/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 30",
+        "url": "https://api.openstreetmap.org/api/0.6/way/372367114/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 31",
+        "url": "https://api.openstreetmap.org/api/0.6/way/531949695/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 32",
+        "url": "https://api.openstreetmap.org/api/0.6/way/531949688/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 33",
+        "url": "https://api.openstreetmap.org/api/0.6/way/514202243/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 34",
+        "url": "https://api.openstreetmap.org/api/0.6/way/532029612/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 35",
+        "url": "https://api.openstreetmap.org/api/0.6/way/514202242/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 36",
+        "url": "https://api.openstreetmap.org/api/0.6/way/514202241/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 37",
+        "url": "https://api.openstreetmap.org/api/0.6/way/152896525/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 38",
+        "url": "https://api.openstreetmap.org/api/0.6/way/45316342/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 39",
+        "url": "https://api.openstreetmap.org/api/0.6/way/161938939/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 40",
+        "url": "https://api.openstreetmap.org/api/0.6/way/45334542/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 41",
+        "url": "https://api.openstreetmap.org/api/0.6/way/161924656/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 42",
+        "url": "https://api.openstreetmap.org/api/0.6/way/161924661/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 43",
+        "url": "https://api.openstreetmap.org/api/0.6/way/161924659/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 44",
+        "url": "https://api.openstreetmap.org/api/0.6/way/161924664/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 45",
+        "url": "https://api.openstreetmap.org/api/0.6/way/152897010/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 46",
+        "url": "https://api.openstreetmap.org/api/0.6/way/401180408/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "OpenStreetMap geometry supplement 47",
+        "url": "https://api.openstreetmap.org/api/0.6/way/1442284472/full",
+        "licence": "Open Database License (ODbL) 1.0",
+        "use": "Completed park/place boundaries or missing source coordinates. Paths in parks without explicit 24/7 opening are excluded from this night-routing snapshot."
+      },
+      {
+        "name": "Generalitat de Catalunya",
+        "url": "https://analisi.transparenciacatalunya.cat/d/qnyt-emjc",
+        "licence": "Generalitat open-information terms; see source",
+        "use": "Area-level crime source reference only. Not used in street ranking. No incident data is included."
+      },
+      {
+        "name": "Barcelona municipal camera inventory",
+        "url": "https://opendata-ajuntament.barcelona.cat/data/en/dataset/infraestructures-inventari-cameres",
+        "licence": "CC BY 4.0",
+        "use": "165 mapped inventory records in the coverage area. Nearby records are grouped as locations, not verified hardware counts. Registration dates are not operational checks."
+      },
+      {
+        "name": "BBBike local vector map",
+        "url": "https://download.bbbike.org/osm/bbbike/Barcelona/",
+        "licence": "OpenStreetMap ODbL 1.0",
+        "use": "Locally served Shortbread vector tiles; no user map requests are sent to BBBike."
+      }
+    ],
+    "transitSource": {
+      "name": "OpenStreetMap contributors",
+      "licence": "ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "sha256": "d37cd8a140fe086abf557f23446862bccef838cf0f5d5c72fe3f60ca3d4ffe52"
+    },
+    "places24hPreparedAt": "2026-12-09T08:57:06+00:00",
+    "places24hSources": [
+      {
+        "kind": "barcelona-census-2024",
+        "candidateSha256": "1a766d8a20e6dbf37631b10e490b979321766f7240710eaab432a2c0c13a41fc",
+        "candidates": 140,
+        "inputSha256": "b3517720f009b8d4fe2a51251fa48c3d66054dbb7bb27faf9014a1a3b5b752b6",
+        "licence": "CC BY 4.0",
+        "attribution": "Source of the data: Barcelona City Council",
+        "dataFileAttribution": "Ajuntament de Barcelona - Open Data BCN"
+      },
+      {
+        "kind": "osm-opening-hours-24-7",
+        "candidateSha256": "6e5869d0b0da492a186c19599f8fffe67159ef01c1c5e2d7cff8717a8ad3124d",
+        "candidates": 190,
+        "inputSha256": "311fffb4a489c21e84031e0a5879161f7e133828a08e67ae74b29d3f3522be35",
+        "licence": "ODbL 1.0",
+        "attribution": "(c) OpenStreetMap contributors"
+      }
+    ],
+    "additionalDatesAndTransformations": "NOTICE.txt; original per-record fields remain unchanged",
+    "municipalTermsUrl": "https://opendata-ajuntament.barcelona.cat/en/condicions-us",
+    "municipalTermsVerification": {
+      "checked": "2026-12-13",
+      "result": "HTTP 200 in EN, ES and CA; both datasets used are CC BY 4.0",
+      "pageSha256": {
+        "en": "b0d587c4bd1cb901275b43bde57b7f68e0c3f6aa7a6652db4f98fa335c402f5a",
+        "es": "e8d719dcf688931b2e2d443c50655a264a4c1165885c8896eb29454c8aeabbfa",
+        "ca": "440defed11116f44a8a1e329165d5160673d6d55b1fbe2ca8bcf5be9b81e32ac"
+      },
+      "requires": "cite the source in the stated form and identify modifications when distributing"
+    },
+    "requiredCitation": {
+      "en": "Source of the data: Barcelona City Council",
+      "es": "Fuente de los datos: Ayuntamiento de Barcelona",
+      "ca": "Font de les dades: Ajuntament de Barcelona",
+      "link": "https://opendata-ajuntament.barcelona.cat/"
+    },
+    "openDataBcnSourceDates": {
+      "cameraInventory": {
+        "dataset": "https://opendata-ajuntament.barcelona.cat/data/en/dataset/infraestructures-inventari-cameres",
+        "datasetLastUpdated": "2024-02-13T08:44:23",
+        "resource": "Infraestructures_Inventari_CameresSeguretat.csv",
+        "resourceCreated": "2023-04-19T10:58:02",
+        "resourceLastModified": null,
+        "inputSha256": null,
+        "note": "The import did not record the CSV checksum."
+      },
+      "census2024": {
+        "dataset": "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/cens-locals-planta-baixa-act-economica",
+        "datasetLastUpdated": "2025-12-02T15:23:16",
+        "resource": "2024_CensComercial_BCN.csv",
+        "resourceCreated": "2025-02-14T06:50:23",
+        "resourceLastModified": "2025-02-14T06:50:23",
+        "inputSha256": "b3517720f009b8d4fe2a51251fa48c3d66054dbb7bb27faf9014a1a3b5b752b6"
+      },
+      "checked": "2026-12-13",
+      "note": "Dates as published in the Open Data BCN catalogue; no data refresh."
+    },
+    "modificationsByNightPath": [
+      "Clipped to the Barcelona coverage area (165 camera inventory records used).",
+      "Camera records within 5 m of each other or of a mapped OpenStreetMap camera grouped as one map location with their source references (142 locations).",
+      "140 of the 2024 census's 68,024 premises selected as 24-hour places."
+    ]
+  }
+}

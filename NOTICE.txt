@@ -1,0 +1,65 @@
+NightPath - Barcelona database redistribution
+
+Copyright OpenStreetMap contributors.
+OSM-derived pedestrian graph, search catalogue, mapped lighting, basemap
+and transit labels: Open Database License (ODbL) 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Full licence: licenses/ODbL-1.0.txt
+
+The complete machine-readable derivative files are included in this package
+under data/barcelona/ and maps/, listed in inventory.json and SHA256SUMS.
+These are the exact ten files in the identified candidate, not just an
+upstream extract or a description of the transformation.
+
+Sources and unchanged dates:
+- BBBike Barcelona OpenStreetMap extract: 2026-10-10T17:01:02.000Z,
+  snapshot osm-ed1000c68c7c, plus OSM geometry supplements referenced in
+  data/barcelona/summary.json.
+  https://download.bbbike.org/osm/bbbike/Barcelona/
+- Local Shortbread PMTiles archive: BBBike generation 2026-10-11.
+  Extract/map generation: BBBike.org and tilemaker/Shortbread.
+- Named places, addresses and entrances retain source identifiers.
+  The place-import report records omissions. No house positions are
+  interpolated; boundaries/site reference points are not verified doors.
+
+Open Data BCN datasets (camera inventory and commercial premises census):
+Source of the data: Barcelona City Council
+Font de les dades: Ajuntament de Barcelona
+Fuente de los datos: Ayuntamiento de Barcelona
+Licence: CC BY 4.0. Full licence: licenses/CC-BY-4.0.txt
+https://creativecommons.org/licenses/by/4.0/
+Terms of use (checked 2026-12-13):
+https://opendata-ajuntament.barcelona.cat/en/condicions-us
+No endorsement by Barcelona City Council is implied.
+
+Camera inventory:
+https://opendata-ajuntament.barcelona.cat/data/en/dataset/infraestructures-inventari-cameres
+Dataset last updated 2024-02-13; CSV resource published 2023-04-19 with no
+later modification date.
+Modified by NightPath: clipped to the Barcelona coverage area (165 records
+used); records within 5 m of each other or of a mapped OpenStreetMap camera
+are grouped as one map location with their source references (142 locations).
+Registration dates do not establish current operation, monitoring or field
+of view.
+
+Source-reported 24-hour-place candidates:
+https://opendata-ajuntament.barcelona.cat/data/ca/dataset/cens-locals-planta-baixa-act-economica
+2024 census; original updates 2023-2024; CSV resource modified 2025-02-14
+(the dataset record was updated 2025-12-02).
+Modified by NightPath: 140 of the CSV's 68,024 premises were selected as
+24-hour places.
+Supplementary OSM 24/7 records use ODbL 1.0 and a saved database state of
+2026-12-09. The candidate file was prepared on 2026-12-09.
+Municipal and OSM identities, licences, input checksums and underlying
+records remain distinct in data/barcelona/places24h-20261209.json.gzip.
+Hours, staffing, entrance access and current public access are unverified.
+This optional map/search layer does not rank routes.
+
+Transit labels are informational map decoration. Their OSM source identity
+and input checksum remain in data/barcelona/transit.json. No TMB trademark
+permission or source endorsement is claimed.
+
+The notice shown in the app under Data licences is at data/NOTICE.txt.
+Original source dates are not refreshed by this redistribution preparation.
+Neither missing records nor low counts establish safety.

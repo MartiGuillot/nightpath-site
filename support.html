@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#141b1f" />
+  <meta name="description" content="Help with NightPath night-walking directions." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <title>Support · NightPath</title>
+  <script src="legal-language.js" defer></script>
+  <style>
+    :root { color-scheme: dark; --ink: #dde8d4; --body: #b3c3ad; --muted: #8fa189; --line: #34433580; --accent: #c4f27a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #141b1f; color: var(--body); font: 16px/1.7 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-text-size-adjust: 100%; }
+    main { max-width: 40rem; margin: 0 auto; padding: max(3rem, env(safe-area-inset-top)) 1.4rem 4rem; }
+    header { display: flex; align-items: center; gap: .7rem; margin-bottom: 2.6rem; }
+    header img { width: 34px; height: 34px; }
+    header a { color: var(--ink); font-weight: 600; text-decoration: none; letter-spacing: .01em; }
+    h1 { color: var(--ink); font-size: clamp(1.9rem, 6vw, 2.5rem); line-height: 1.15; font-weight: 600; margin: 0 0 .6rem; }
+    .lede { font-size: 1.12rem; color: var(--ink); margin: 0 0 2.4rem; }
+    .contact { border: 1px solid var(--line); border-radius: 12px; padding: 1.1rem 1.25rem; background: #1b2522; }
+    .contact p { margin: 0; }
+    h2 { color: var(--ink); font-size: 1.05rem; font-weight: 600; margin: 2.2rem 0 .4rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+    p { max-width: 65ch; }
+    a { color: var(--accent); text-underline-offset: .18em; }
+    strong { color: var(--ink); font-weight: 600; }
+    .todo { background: #f5d76e; color: #1d1a10; padding: 0 .3em; border-radius: 3px; }
+    footer { margin-top: 3rem; color: var(--muted); font-size: .9rem; }
+    .languages { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin: -1.5rem 0 1.8rem; }
+    .languages a { display: inline-flex; align-items: center; min-height: 44px; }
+    .languages [aria-current="page"] { color: var(--ink); text-decoration: none; }
+  </style>
+</head>
+<body>
+<main>
+  <header><img src="favicon.svg" alt="" /><a href="./">NightPath</a></header>
+  <nav class="languages" aria-label="Language"><a href="?lang=en" lang="en" aria-current="page">English</a><a href="?lang=es" lang="es">Español</a><a href="?lang=ca" lang="ca">Català</a></nav>
+  <article data-language="en">
+  <h1>Support</h1>
+  <p class="lede">Walking directions for the night, built around street lighting and security cameras.</p>
+  <div class="contact"><p>Email <a href="mailto:nightpathapp@gmail.com">nightpathapp@gmail.com</a> for help, feedback or a city request. Describe the problem using public example locations and your phone model; avoid home, work or a personal journey unless necessary. The link opens your email app: nothing is attached or sent automatically. TestFlight testers can also use TestFlight’s feedback controls. See our <a href="privacy.html?lang=en">privacy policy</a> for how correspondence and feedback are handled.</p></div>
+
+  <h2>Is the suggested route safe?</h2>
+  <p>The Barcelona-first release compares routes using mapped lighting and cameras. It does not score crime or see current conditions. Source data can be incomplete; a suggested route is not a safety guarantee. Use your judgement and call <strong>112</strong> in an emergency in Spain.</p>
+
+  <h2>Why does it ask for my location?</h2>
+  <p>Opening the app requests optional foreground location to detect whether you are within the supported Barcelona map. If allowed, the dot updates while the app is visible, even before a walk. Typing never requests location. If you decline or are outside coverage, choose a Barcelona destination and type a Barcelona start to preview a route. Both endpoints remain editable while routes calculate automatically.</p>
+
+  <h2>Why can I preview a route but not start walking?</h2>
+  <p>A manually chosen start is for preview. When you tap “Start walking”, the app gets a recent, sufficiently accurate position inside the supported area and recalculates from where you are to the same destination. Guidance begins only when that route is ready. Unavailable location or a missing connection to a walking path prevents guidance from starting. A failed or cancelled Start keeps your preview; use Retry for another attempt. X during calculation cancels that attempt; X in the ordinary preview clears the route and destination. Location updates alone never replace your manual start while planning.</p>
+
+  <h2>Does guidance work with the screen locked?</h2>
+  <p>The native apps are designed to continue location updates only during a walk you start, until detected arrival or “End this walk”. Availability depends on device permissions and system behaviour; it is not an unconditional locked-screen guarantee. Directions are displayed on screen; there are no spoken turn prompts. iOS shows a location indicator; Android uses a walking notification when permitted. The website pauses guidance when hidden.</p>
+
+  <h2>Which areas are covered?</h2>
+  <p>Barcelona only, within the outlined map area. Metro entrances, opening hours and street closures are not checked live.</p>
+
+  <h2>Does it work without internet?</h2>
+  <p>The native apps include their maps and routing data, so search and route planning work offline. The website downloads public assets and may reuse cached files; full offline availability is not guaranteed there. Live conditions are not included. Email, support pages and external source or download links need a connection.</p>
+
+  <h2>How do I remove saved information?</h2>
+  <p>Remove Home, Work or individual places in Saved. Completed searches and the last map view also persist on this device; clear the app's stored data or the website's site data to remove them all. Closing the app is not deletion of saved information. Active routes and raw GPS fixes are not saved as journey history.</p>
+
+  <h2>What does the alarm button do?</h2>
+  <p>It plays a loud siren on your phone only. It does not call emergency services, contact anyone or share your location.</p>
+
+  <footer><a href="privacy.html?lang=en">Privacy policy</a> · <a href="data/NOTICE.txt">Data licences</a></footer>
+  </article>
+  <article data-language="es" hidden>
+    <h1>Ayuda</h1>
+    <p class="lede">Rutas a pie para la noche, basadas en alumbrado y cámaras registrados en el mapa.</p>
+    <div class="contact"><p>Escribe a <a href="mailto:nightpathapp@gmail.com">nightpathapp@gmail.com</a> para pedir ayuda, enviar comentarios o solicitar una ciudad. Describe el problema con lugares públicos y el modelo de tu teléfono; evita casa, trabajo o un trayecto personal salvo que sea necesario. El enlace abre tu app de correo: no se adjunta ni envía nada automáticamente. Los testers también pueden usar los controles de comentarios de TestFlight. Consulta cómo se trata esta información en la <a href="privacy.html?lang=es">política de privacidad</a>.</p></div>
+    <h2>¿La ruta sugerida es segura?</h2>
+    <p>Este lanzamiento para Barcelona compara rutas con alumbrado y cámaras registrados. No puntúa la delincuencia ni consulta condiciones en directo. Los datos pueden estar incompletos; una ruta sugerida no garantiza seguridad. Usa tu criterio y llama al <strong>112</strong> en una emergencia en España.</p>
+    <h2>¿Por qué pide mi ubicación?</h2>
+    <p>Al abrir la app se solicita ubicación opcional en primer plano para comprobar si estás dentro del mapa de Barcelona. Si la permites, el punto se actualiza mientras la app es visible, incluso antes de caminar. Escribir no solicita ubicación. Si la rechazas o estás fuera de cobertura, elige un destino y escribe un inicio de Barcelona para consultar la ruta. Ambos extremos siguen siendo editables mientras las rutas se calculan automáticamente.</p>
+    <h2>¿Por qué puedo consultar la ruta pero no iniciar el paseo?</h2>
+    <p>Un inicio manual sirve para consultar la ruta. Al pulsar «Empezar a caminar», la app obtiene una posición reciente y suficientemente precisa dentro de cobertura y calcula desde allí hasta el mismo destino. Las indicaciones comienzan cuando esa ruta está lista. Si falta ubicación o conexión con un camino, no pueden comenzar. Un intento fallido o cancelado conserva la ruta previa; usa Reintentar para intentarlo de nuevo. X durante el cálculo cancela el intento; X en la vista previa normal borra ruta y destino. Las actualizaciones de ubicación por sí solas nunca sustituyen tu inicio manual.</p>
+    <h2>¿Funciona con la pantalla bloqueada?</h2>
+    <p>Las apps nativas están diseñadas para continuar recibiendo ubicación solo durante un paseo que inicies, hasta detectar la llegada o pulsar «Terminar este recorrido». Depende de los permisos y del sistema; no es una garantía incondicional. Las indicaciones se muestran en pantalla, sin avisos de voz. iOS muestra un indicador de ubicación; Android usa una notificación cuando está permitida. La web pausa las indicaciones cuando está oculta.</p>
+    <h2>¿Qué zonas están incluidas?</h2>
+    <p>Solo Barcelona, dentro del área señalada en el mapa. No se comprueban en directo los accesos de metro, horarios ni cierres de calles.</p>
+    <h2>¿Funciona sin internet?</h2>
+    <p>Las apps nativas incluyen mapas y datos de rutas, por lo que puedes buscar y planificar sin internet. La web descarga archivos públicos y puede reutilizar la caché; no garantiza disponibilidad completa sin conexión. No incluye condiciones en directo. El correo, las páginas de ayuda y los enlaces externos a fuentes o descargas necesitan conexión.</p>
+    <h2>¿Cómo borro la información guardada?</h2>
+    <p>Quita Casa, Trabajo o lugares individuales en Guardados. Las búsquedas completadas y la última vista del mapa también persisten en el dispositivo; borra los datos de la app o del sitio web para eliminarlos todos. Cerrar la app no borra esa información. Las rutas activas y las lecturas GPS no se guardan como historial de viajes.</p>
+    <h2>¿Qué hace el botón de alarma?</h2>
+    <p>Reproduce una sirena fuerte solo en tu teléfono. No llama a emergencias, no contacta con nadie ni comparte tu ubicación.</p>
+    <footer><a href="privacy.html?lang=es">Política de privacidad</a> · <a href="data/NOTICE.txt">Licencias de datos</a></footer>
+  </article>
+  <article data-language="ca" hidden>
+    <h1>Ajuda</h1>
+    <p class="lede">Rutes a peu per a la nit, basades en enllumenat i càmeres registrats al mapa.</p>
+    <div class="contact"><p>Escriu a <a href="mailto:nightpathapp@gmail.com">nightpathapp@gmail.com</a> per demanar ajuda, enviar comentaris o sol·licitar una ciutat. Descriu el problema amb llocs públics i el model del telèfon; evita casa, feina o un trajecte personal llevat que calgui. L'enllaç obre l'app de correu: no s'adjunta ni s'envia res automàticament. Els testers també poden fer servir els controls de comentaris de TestFlight. Consulta com es tracta aquesta informació a la <a href="privacy.html?lang=ca">política de privacitat</a>.</p></div>
+    <h2>La ruta suggerida és segura?</h2>
+    <p>Aquest llançament per a Barcelona compara rutes amb enllumenat i càmeres registrats. No puntua la delinqüència ni consulta condicions en directe. Les dades poden ser incompletes; una ruta suggerida no garanteix seguretat. Fes servir el teu criteri i truca al <strong>112</strong> en una emergència a Espanya.</p>
+    <h2>Per què demana la ubicació?</h2>
+    <p>En obrir l'app es demana ubicació opcional en primer pla per comprovar si ets dins del mapa de Barcelona. Si la permets, el punt s'actualitza mentre l'app és visible, fins i tot abans de caminar. Escriure no demana ubicació. Si la rebutges o ets fora de cobertura, tria un destí i escriu un inici de Barcelona per consultar la ruta. Tots dos extrems continuen sent editables mentre les rutes es calculen automàticament.</p>
+    <h2>Per què puc consultar la ruta però no iniciar el passeig?</h2>
+    <p>Un inici manual serveix per consultar la ruta. En prémer «Comença a caminar», l'app obté una posició recent i prou precisa dins de cobertura i calcula des d'allà fins al mateix destí. Les indicacions comencen quan la ruta és a punt. Si falta ubicació o connexió amb un camí, no poden començar. Un intent fallit o cancel·lat conserva la ruta prèvia; torna-ho a provar per fer un altre intent. X durant el càlcul cancel·la l'intent; X a la vista prèvia normal esborra ruta i destí. Les actualitzacions d'ubicació per si soles no substitueixen l'inici manual.</p>
+    <h2>Funciona amb la pantalla bloquejada?</h2>
+    <p>Les apps natives estan dissenyades per continuar rebent ubicació només durant un passeig que iniciïs, fins a detectar l'arribada o prémer «Acaba aquest recorregut». Depèn dels permisos i del sistema; no és una garantia incondicional. Les indicacions es mostren a la pantalla, sense avisos de veu. iOS mostra un indicador d'ubicació; Android fa servir una notificació quan és permesa. La web pausa les indicacions quan és oculta.</p>
+    <h2>Quines zones estan incloses?</h2>
+    <p>Només Barcelona, dins de l'àrea assenyalada al mapa. No es comproven en directe els accessos de metro, els horaris ni els talls de carrers.</p>
+    <h2>Funciona sense internet?</h2>
+    <p>Les apps natives inclouen mapes i dades de rutes, de manera que pots cercar i planificar sense internet. La web descarrega fitxers públics i pot reutilitzar la memòria cau; no garanteix disponibilitat completa sense connexió. No inclou condicions en directe. El correu, les pàgines d'ajuda i els enllaços externs a fonts o descàrregues necessiten connexió.</p>
+    <h2>Com esborro la informació desada?</h2>
+    <p>Treu Casa, Feina o llocs individuals a Desats. Les cerques completades i l'última vista del mapa també persisteixen al dispositiu; esborra les dades de l'app o del lloc web per eliminar-ho tot. Tancar l'app no esborra aquesta informació. Les rutes actives i les lectures GPS no es desen com a historial de viatges.</p>
+    <h2>Què fa el botó d'alarma?</h2>
+    <p>Reprodueix una sirena forta només al telèfon. No truca a emergències, no contacta amb ningú ni comparteix la ubicació.</p>
+    <footer><a href="privacy.html?lang=ca">Política de privacitat</a> · <a href="data/NOTICE.txt">Llicències de dades</a></footer>
+  </article>
+</main>
+</body>
+</html>

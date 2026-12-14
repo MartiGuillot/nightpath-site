@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#141b1f" />
+  <meta name="description" content="How NightPath handles your location and other data." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <title>Privacy · NightPath</title>
+  <script src="legal-language.js" defer></script>
+  <style>
+    :root { color-scheme: dark; --ink: #dde8d4; --body: #b3c3ad; --muted: #8fa189; --line: #34433580; --accent: #c4f27a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #141b1f; color: var(--body); font: 16px/1.7 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-text-size-adjust: 100%; }
+    main { max-width: 40rem; margin: 0 auto; padding: max(3rem, env(safe-area-inset-top)) 1.4rem 4rem; }
+    header { display: flex; align-items: center; gap: .7rem; margin-bottom: 2.6rem; }
+    header img { width: 34px; height: 34px; }
+    header a { color: var(--ink); font-weight: 600; text-decoration: none; letter-spacing: .01em; }
+    h1 { color: var(--ink); font-size: clamp(1.9rem, 6vw, 2.5rem); line-height: 1.15; font-weight: 600; margin: 0 0 .6rem; text-wrap: balance; }
+    .lede { font-size: 1.12rem; color: var(--ink); margin: 0 0 .4rem; }
+    .meta { color: var(--muted); font-size: .9rem; margin: 0 0 2.4rem; }
+    h2 { color: var(--ink); font-size: 1.05rem; font-weight: 600; margin: 2.4rem 0 .5rem; padding-top: 1.6rem; border-top: 1px solid var(--line); }
+    p, li { max-width: 65ch; }
+    ul { padding-left: 1.2rem; }
+    li { margin: .35rem 0; }
+    li::marker { color: var(--accent); }
+    a { color: var(--accent); text-underline-offset: .18em; }
+    strong { color: var(--ink); font-weight: 600; }
+    footer { margin-top: 3rem; color: var(--muted); font-size: .9rem; }
+    .languages { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin: -1.5rem 0 1.8rem; }
+    .languages a { display: inline-flex; align-items: center; min-height: 44px; }
+    .languages [aria-current="page"] { color: var(--ink); text-decoration: none; }
+  </style>
+</head>
+<body>
+<main>
+  <header><img src="favicon.svg" alt="" /><a href="./">NightPath</a></header>
+  <nav class="languages" aria-label="Language"><a href="?lang=en" lang="en" aria-current="page">English</a><a href="?lang=es" lang="es">Español</a><a href="?lang=ca" lang="ca">Català</a></nav>
+  <article data-language="en">
+  <h1>Privacy policy</h1>
+  <p class="lede">NightPath plans and guides walks on your phone. Your location, searches and routes stay on your device.</p>
+  <p class="meta">NightPath for Barcelona, on iPhone, Android and the web. Publication date: <time datetime="2026-12-14">14 December 2026</time>.</p>
+
+  <h2>Who is responsible</h2>
+  <p>NightPath's operator and data controller is Marti Guillot Torroda, Spain. For privacy or support, email <a href="mailto:nightpathapp@gmail.com">nightpathapp@gmail.com</a>.</p>
+
+  <h2>What stays on your device</h2>
+  <ul>
+    <li><strong>Your location.</strong> NightPath requests optional foreground location when you open the app, to check whether you are inside the supported Barcelona map. If access is granted, the blue dot can follow your position while the app is visible, including before a walk. You can instead type a starting point if access is denied, unavailable or outside coverage. Location buttons and starting a walk can request a fresh position; focusing or typing never makes an additional request. Temporary GPS failure preserves the map and route but pauses GPS-dependent guidance. NightPath processes these readings on your phone and does not transmit them.</li>
+    <li><strong>Searches, destinations and routes.</strong> Address and place search, and route calculation, run on your phone. The native app packages the data; the website downloads its public data files. Up to 12 completed searches or chosen catalogue entries for Barcelona, plus 12 queries without a selected area, are remembered on this device for suggestions. This stores only search/name text and optional source identifiers, not GPS fixes, raw map pins, routes or timestamps. Cancelling or dismissing an unfinished search does not save the draft. Active routes and raw GPS readings are not saved to the app’s local storage. Nothing in your search history is transmitted by NightPath.</li>
+    <li><strong>Saved places and map view.</strong> Home, Work and other places you choose are stored on your device with their coordinates. The latest viewed map area, centre and zoom are also stored locally; these can reveal where you were or places you viewed. They are not restored as a current GPS fix or a journey history. You can remove places in Saved; clear app or site data to remove the saved map view. None of this is sent to us. Older entries outside the supported area remain stored but are not offered by the Barcelona-only release.</li>
+    <li><strong>Saved settings.</strong> Where offered, the app remembers your choice about usage counts. Language follows the effective primary device/browser language.</li>
+  </ul>
+  <p>We do not receive your searches or keep journey history or contacts. A chosen address can appear in the search history on your device. You can erase that history by clearing the app’s stored data (or the website’s site data). There are no accounts, advertising, tracking across apps or websites, or sale of data.</p>
+
+  <h2>Location while the app is in the background</h2>
+  <p>Only a walk you explicitly start enables background location. The native app is designed to keep receiving readings with the screen locked or while you use other apps, to update progress, detect route deviations and recognise arrival. Tracking stops on detected arrival or “End this walk”. Availability depends on permissions and operating-system behaviour; directions are displayed on screen, not spoken. Outside a walk, the blue dot uses foreground updates only. The website pauses guidance when hidden.</p>
+  <p>You can refuse location access. You can still search for a starting point or choose it on the map.</p>
+
+  <h2>Usage counts</h2>
+  <p>Analytics is off for this first-release configuration. Enabling optional usage counts in a future version would require a revised policy, release review and your opt-in before transmission.</p>
+
+  <h2>If you contact support</h2>
+  <p>Sending an email to <a href="mailto:nightpathapp@gmail.com">nightpathapp@gmail.com</a> is your choice. The operator and the mailbox provider, Google Gmail, receive your email address, message and any attachments. No email is sent automatically and NightPath attaches no GPS readings or saved places. Use public example locations where possible rather than home, work or a personal journey. Google describes its handling in its <a href="https://policies.google.com/privacy">privacy policy</a>.</p>
+  <p>Support, feedback and city-request emails are processed on the basis of the operator's legitimate interest in reading and answering messages you choose to send. The operator deletes these emails 12 months after the last message.</p>
+  <p>When you test through TestFlight, Apple automatically collects crash logs and usage information and shares them with the developer. This is separate from NightPath’s disabled analytics and on-device route processing. If you submit feedback, Apple also shares your comments, screenshots and related device/testing information. If you join only through the public link, Apple does not show your name or email to the operator, so you stay anonymous unless you write to us; information you include in feedback can still identify you.</p>
+  <p>The operator uses TestFlight feedback and crash reports only to fix problems in the beta, on the basis of legitimate interest. Each item is deleted in App Store Connect once it has been handled; the rest are deleted when the beta ends. Apple’s own copies follow <a href="https://www.apple.com/legal/privacy/data/en/test-flight/">Apple’s TestFlight terms</a>. The 12-month rule above covers emails only, not TestFlight items.</p>
+
+  <h2>Website and links</h2>
+  <p>GitHub Pages hosts these privacy/support pages and the public Barcelona data download. Visiting them sends ordinary page and file requests to GitHub, including your IP address. GitHub logs visitor IP addresses for security; see its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>. This data-only site does not host the app. Native search and routing use packaged files, without sending your search text or GPS readings to a routing service. Opening pages, sources, licences or a database download contacts that website or provider, under its own privacy policy.</p>
+
+  <h2>Safety information</h2>
+  <p>The Barcelona-first release uses mapped street lighting and cameras, not crime scoring or live safety conditions. Source data can be incomplete. A suggested route is not a guarantee of safety. In an emergency in Spain, call <strong>112</strong>.</p>
+
+  <h2>Your rights</h2>
+  <p>NightPath does not upload your saved places, searches or journeys. To request access, correction, deletion or restriction of processing of correspondence you send, or to object to processing based on legitimate interest, contact <a href="mailto:nightpathapp@gmail.com">nightpathapp@gmail.com</a>. You may complain to your data protection authority (in Spain, the <a href="https://www.aepd.es/">AEPD</a>).</p>
+
+  <h2>Changes</h2>
+  <p>The date above identifies this version of the policy. We update it when the policy changes.</p>
+
+  <footer><a href="support.html?lang=en">Support</a> · <a href="data/NOTICE.txt">Data licences</a></footer>
+  </article>
+  <article data-language="es" hidden>
+    <h1>Política de privacidad</h1>
+    <p class="lede">NightPath planifica y guía paseos en tu teléfono. Tu ubicación, búsquedas y rutas se procesan en tu dispositivo.</p>
+    <p class="meta">NightPath para Barcelona, en iPhone, Android y la web. Fecha de publicación: <time datetime="2026-12-14">14 de diciembre de 2026</time>.</p>
+    <h2>Quién es responsable</h2>
+    <p>El operador de NightPath y responsable del tratamiento es Marti Guillot Torroda, España. Para privacidad o ayuda, escribe a <a href="mailto:nightpathapp@gmail.com">nightpathapp@gmail.com</a>.</p>
+    <h2>Qué se queda en tu dispositivo</h2>
+    <ul>
+      <li><strong>Tu ubicación.</strong> Al abrir la app, NightPath solicita ubicación opcional en primer plano para comprobar si estás dentro del mapa de Barcelona. Si la permites, el punto azul puede seguir tu posición mientras la app está visible, incluso antes de iniciar un paseo. Si no hay permiso, ubicación o cobertura, puedes escribir un inicio. Los botones de ubicación y el inicio de un paseo pueden solicitar una posición reciente; enfocar un campo o escribir no genera otra solicitud. Un fallo temporal conserva el mapa y la ruta, pero pausa las indicaciones que dependen del GPS. NightPath procesa las posiciones en tu teléfono y no las transmite.</li>
+      <li><strong>Búsquedas, destinos y rutas.</strong> La búsqueda y el cálculo de rutas se realizan en tu teléfono. La app nativa incluye los datos; la web descarga sus archivos públicos. Se recuerdan hasta 12 búsquedas completadas o lugares elegidos del catálogo de Barcelona y 12 consultas sin área seleccionada. Solo se guardan el texto y los identificadores de origen opcionales, no posiciones GPS, puntos manuales del mapa, rutas ni fechas. Cancelar o cerrar una búsqueda sin terminar no guarda el borrador. Las rutas activas y las lecturas GPS no se guardan en el almacenamiento local de la app. NightPath no transmite el historial.</li>
+      <li><strong>Lugares guardados y vista del mapa.</strong> Casa, Trabajo y otros lugares se guardan con sus coordenadas. También se guardan el área, centro y zoom de la última vista; pueden revelar dónde estabas o qué lugares consultaste. No se restauran como posición GPS actual ni historial de viajes. Puedes quitar lugares en Guardados; borra los datos de la app o del sitio para quitar la vista del mapa. No se nos envía esta información. Las entradas antiguas fuera de cobertura se conservan, pero no se ofrecen en este lanzamiento solo para Barcelona.</li>
+      <li><strong>Ajustes guardados.</strong> Cuando se ofrece, la app recuerda tu elección sobre estadísticas de uso. El idioma sigue el idioma principal efectivo del dispositivo o navegador.</li>
+    </ul>
+    <p>No recibimos tus búsquedas ni mantenemos un historial de viajes o contactos. Una dirección elegida puede aparecer en tu historial local. Puedes borrarlo eliminando los datos almacenados de la app o del sitio web. No hay cuentas, publicidad, seguimiento entre apps o sitios, ni venta de datos.</p>
+    <h2>Ubicación en segundo plano</h2>
+    <p>Solo un paseo que tú inicies activa la ubicación en segundo plano. La app nativa está diseñada para recibir posiciones con la pantalla bloqueada o mientras usas otras apps, actualizar el progreso, detectar desvíos y reconocer la llegada. El seguimiento termina al detectar la llegada o al pulsar «Terminar este recorrido». Depende de los permisos y del sistema; las indicaciones se muestran en pantalla, no se leen en voz alta. Fuera de un paseo, el punto azul solo usa actualizaciones en primer plano. La web pausa las indicaciones cuando está oculta.</p>
+    <p>Puedes rechazar el permiso y seguir buscando un inicio o eligiéndolo en el mapa.</p>
+    <h2>Estadísticas de uso</h2>
+    <p>La analítica está desactivada en esta configuración de primer lanzamiento. Activar estadísticas opcionales en una versión futura requeriría revisar la política y el lanzamiento y obtener tu consentimiento antes de transmitirlas.</p>
+    <h2>Si contactas o envías comentarios</h2>
+    <p>Enviar un correo a <a href="mailto:nightpathapp@gmail.com">nightpathapp@gmail.com</a> es tu decisión. El operador y Google Gmail, proveedor del buzón, reciben tu dirección de correo, mensaje y archivos adjuntos. No se envía nada automáticamente ni se adjuntan posiciones GPS o lugares guardados. Usa lugares públicos como ejemplo en vez de casa, trabajo o un trayecto personal cuando sea posible. Consulta la <a href="https://policies.google.com/privacy?hl=es">política de privacidad de Google</a>.</p>
+    <p>Los correos de ayuda, comentarios y solicitudes de ciudades se tratan sobre la base del interés legítimo del operador en leer y responder los mensajes que decides enviar. El operador elimina estos correos 12 meses después del último mensaje.</p>
+    <p>Al probar la app mediante TestFlight, Apple recoge automáticamente registros de fallos y datos de uso y los comparte con el desarrollador. Es independiente de la analítica desactivada de NightPath y del cálculo de rutas en el dispositivo. Si envías comentarios, Apple también comparte tus textos, capturas e información del dispositivo y de la prueba. Si te unes solo mediante el enlace público, Apple no muestra tu nombre ni tu correo al operador, así que eres anónimo salvo que nos escribas; lo que incluyas en tus comentarios sí puede identificarte.</p>
+    <p>El operador usa los comentarios y los informes de fallos de TestFlight solo para corregir problemas de la beta, sobre la base del interés legítimo. Cada elemento se elimina en App Store Connect cuando se ha resuelto; el resto se elimina al terminar la beta. Las copias propias de Apple siguen las <a href="https://www.apple.com/legal/privacy/data/es/test-flight/">condiciones de TestFlight de Apple</a>. La regla de 12 meses anterior solo se aplica a los correos, no a los elementos de TestFlight.</p>
+    <h2>Web y enlaces</h2>
+    <p>GitHub Pages aloja estas páginas de privacidad y ayuda y la descarga pública de datos de Barcelona. Visitarlas envía a GitHub solicitudes de páginas y archivos, incluida tu dirección IP. GitHub registra las direcciones IP de visitantes por seguridad; consulta su <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad</a>. Este sitio solo de datos no aloja la app. La búsqueda y el cálculo nativos usan archivos incluidos en la app, sin enviar tus consultas o GPS a un servicio de rutas. Abrir páginas, fuentes, licencias o una descarga de datos contacta con ese sitio o proveedor, sujeto a su política de privacidad.</p>
+    <h2>Información de seguridad</h2>
+    <p>Este lanzamiento para Barcelona usa alumbrado y cámaras registrados en el mapa, no puntuaciones de delincuencia ni condiciones en directo. Los datos pueden estar incompletos. Una ruta sugerida no garantiza seguridad. En una emergencia en España, llama al <strong>112</strong>.</p>
+    <h2>Tus derechos</h2>
+    <p>NightPath no sube tus lugares guardados, búsquedas ni viajes. Para solicitar acceso, rectificación, supresión o limitación del tratamiento de la correspondencia que envíes, u oponerte al tratamiento basado en el interés legítimo, escribe a <a href="mailto:nightpathapp@gmail.com">nightpathapp@gmail.com</a>. Puedes reclamar ante tu autoridad de protección de datos; en España, la <a href="https://www.aepd.es/">AEPD</a>.</p>
+    <h2>Cambios</h2>
+    <p>La fecha anterior identifica esta versión de la política. La actualizamos cuando cambia la política.</p>
+    <footer><a href="support.html?lang=es">Ayuda</a> · <a href="data/NOTICE.txt">Licencias de datos</a></footer>
+  </article>
+  <article data-language="ca" hidden>
+    <h1>Política de privacitat</h1>
+    <p class="lede">NightPath planifica i guia passeigs al teu telèfon. La ubicació, les cerques i les rutes es processen al dispositiu.</p>
+    <p class="meta">NightPath per a Barcelona, a iPhone, Android i la web. Data de publicació: <time datetime="2026-12-14">14 de desembre de 2026</time>.</p>
+    <h2>Qui n'és responsable</h2>
+    <p>L'operador de NightPath i responsable del tractament és Marti Guillot Torroda, Espanya. Per a privacitat o ajuda, escriu a <a href="mailto:nightpathapp@gmail.com">nightpathapp@gmail.com</a>.</p>
+    <h2>Què es queda al dispositiu</h2>
+    <ul>
+      <li><strong>La teva ubicació.</strong> En obrir l'app, NightPath demana ubicació opcional en primer pla per comprovar si ets dins del mapa de Barcelona. Si la permets, el punt blau pot seguir la teva posició mentre l'app és visible, fins i tot abans d'iniciar un passeig. Si no hi ha permís, ubicació o cobertura, pots escriure un inici. Els botons d'ubicació i l'inici d'un passeig poden demanar una posició recent; enfocar un camp o escriure no en demana cap altra. Una fallada temporal conserva el mapa i la ruta, però pausa les indicacions que depenen del GPS. NightPath processa les posicions al telèfon i no les transmet.</li>
+      <li><strong>Cerques, destinacions i rutes.</strong> La cerca i el càlcul de rutes es fan al telèfon. L'app nativa inclou les dades; la web descarrega els fitxers públics. Es recorden fins a 12 cerques completades o llocs triats del catàleg de Barcelona i 12 consultes sense àrea seleccionada. Només es desen el text i els identificadors d'origen opcionals, no posicions GPS, punts manuals del mapa, rutes ni dates. Cancel·lar o tancar una cerca sense acabar no desa l'esborrany. Les rutes actives i les lectures GPS no es desen a l'emmagatzematge local de l'app. NightPath no transmet l'historial.</li>
+      <li><strong>Llocs desats i vista del mapa.</strong> Casa, Feina i altres llocs es desen amb les coordenades. També es desen l'àrea, el centre i el zoom de l'última vista; poden revelar on eres o quins llocs has consultat. No es restauren com a posició GPS actual ni historial de viatges. Pots treure llocs a Desats; esborra les dades de l'app o del lloc web per treure la vista del mapa. No rebem aquesta informació. Les entrades antigues fora de cobertura es conserven, però no s'ofereixen en aquest llançament només per a Barcelona.</li>
+      <li><strong>Ajustos desats.</strong> Quan s'ofereix, l'app recorda la tria sobre estadístiques d'ús. L'idioma segueix l'idioma principal efectiu del dispositiu o navegador.</li>
+    </ul>
+    <p>No rebem les teves cerques ni mantenim un historial de viatges o contactes. Una adreça triada pot aparèixer a l'historial local. El pots esborrar eliminant les dades desades de l'app o del lloc web. No hi ha comptes, publicitat, seguiment entre apps o llocs web, ni venda de dades.</p>
+    <h2>Ubicació en segon pla</h2>
+    <p>Només un passeig que tu iniciïs activa la ubicació en segon pla. L'app nativa està dissenyada per rebre posicions amb la pantalla bloquejada o mentre fas servir altres apps, actualitzar el progrés, detectar desviacions i reconèixer l'arribada. El seguiment s'atura en detectar l'arribada o en prémer «Acaba aquest recorregut». Depèn dels permisos i del sistema; les indicacions es mostren a la pantalla, no es llegeixen en veu alta. Fora d'un passeig, el punt blau només fa servir actualitzacions en primer pla. La web pausa les indicacions quan és oculta.</p>
+    <p>Pots rebutjar el permís i continuar cercant un inici o triant-lo al mapa.</p>
+    <h2>Estadístiques d'ús</h2>
+    <p>L'analítica està desactivada en aquesta configuració de primer llançament. Activar estadístiques opcionals en una versió futura requeriria revisar la política i el llançament i obtenir el teu consentiment abans de transmetre-les.</p>
+    <h2>Si contactes o envies comentaris</h2>
+    <p>Enviar un correu a <a href="mailto:nightpathapp@gmail.com">nightpathapp@gmail.com</a> és decisió teva. L'operador i Google Gmail, proveïdor de la bústia, reben la teva adreça, el missatge i els fitxers adjunts. No s'envia res automàticament ni s'hi adjunten posicions GPS o llocs desats. Fes servir llocs públics com a exemple en comptes de casa, feina o un trajecte personal sempre que sigui possible. Consulta la <a href="https://policies.google.com/privacy?hl=ca">política de privacitat de Google</a>.</p>
+    <p>Els correus d'ajuda, comentaris i sol·licituds de ciutats es tracten sobre la base de l'interès legítim de l'operador a llegir i respondre els missatges que decideixes enviar. L'operador elimina aquests correus 12 mesos després de l'últim missatge.</p>
+    <p>En provar l'app mitjançant TestFlight, Apple recull automàticament registres de fallades i dades d'ús i els comparteix amb el desenvolupador. És independent de l'analítica desactivada de NightPath i del càlcul de rutes al dispositiu. Si envies comentaris, Apple també comparteix els textos, captures i informació del dispositiu i de la prova. Si t'hi afegeixes només amb l'enllaç públic, Apple no mostra el teu nom ni el teu correu a l'operador, de manera que ets anònim tret que ens escriguis; el que incloguis als comentaris sí que et pot identificar.</p>
+    <p>L'operador fa servir els comentaris i els informes de fallades de TestFlight només per corregir problemes de la beta, sobre la base de l'interès legítim. Cada element s'elimina a App Store Connect quan s'ha resolt; la resta s'elimina en acabar la beta. Les còpies pròpies d'Apple segueixen les <a href="https://www.apple.com/legal/privacy/data/en/test-flight/">condicions de TestFlight d'Apple</a>. La regla dels 12 mesos anterior només s'aplica als correus, no als elements de TestFlight.</p>
+    <h2>Web i enllaços</h2>
+    <p>GitHub Pages allotja aquestes pàgines de privacitat i ajuda i la descàrrega pública de dades de Barcelona. Visitar-les envia a GitHub peticions de pàgines i fitxers, inclosa l'adreça IP. GitHub registra les adreces IP dels visitants per seguretat; consulta la seva <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">declaració de privacitat</a>. Aquest lloc només de dades no allotja l'app. La cerca i el càlcul natius fan servir fitxers inclosos a l'app, sense enviar consultes o GPS a un servei de rutes. Obrir pàgines, fonts, llicències o una descàrrega de dades contacta amb aquell lloc o proveïdor, segons la seva política de privacitat.</p>
+    <h2>Informació de seguretat</h2>
+    <p>Aquest llançament per a Barcelona fa servir enllumenat i càmeres registrats al mapa, no puntuacions de delinqüència ni condicions en directe. Les dades poden ser incompletes. Una ruta suggerida no garanteix seguretat. En una emergència a Espanya, truca al <strong>112</strong>.</p>
+    <h2>Els teus drets</h2>
+    <p>NightPath no puja els llocs desats, les cerques ni els viatges. Per demanar accés, rectificació, supressió o limitació del tractament de la correspondència que enviïs, o oposar-te al tractament basat en l'interès legítim, escriu a <a href="mailto:nightpathapp@gmail.com">nightpathapp@gmail.com</a>. Pots reclamar davant l'autoritat de protecció de dades; a Espanya, l'<a href="https://www.aepd.es/">AEPD</a>.</p>
+    <h2>Canvis</h2>
+    <p>La data anterior identifica aquesta versió de la política. L'actualitzem quan canvia la política.</p>
+    <footer><a href="support.html?lang=ca">Ajuda</a> · <a href="data/NOTICE.txt">Llicències de dades</a></footer>
+  </article>
+</main>
+</body>
+</html>

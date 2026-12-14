@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141b1f">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>Barcelona map data · NightPath</title>
+  <script src="legal-language.js" defer></script>
+  <style>
+    :root { color-scheme: dark; --ink: #dde8d4; --body: #b3c3ad; --line: #344335; --accent: #c4f27a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #141b1f; color: var(--body); font: 16px/1.7 system-ui, -apple-system, sans-serif; -webkit-text-size-adjust: 100%; }
+    main { max-width: 46rem; margin: auto; padding: 2rem 1.4rem 4rem; }
+    header { display: flex; align-items: center; gap: .7rem; margin-bottom: 1.2rem; color: var(--ink); font-weight: 600; }
+    header img { width: 34px; height: 34px; }
+    h1 { font-size: clamp(1.9rem, 6vw, 2.5rem); margin: 1.5rem 0 1rem; text-wrap: balance; }
+    h1, h2 { color: var(--ink); line-height: 1.25; }
+    h2 { font-size: 1.25rem; margin: 2.5rem 0 .7rem; }
+    p { max-width: 65ch; }
+    a { color: var(--accent); text-underline-offset: .18em; overflow-wrap: anywhere; }
+    a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .languages, .page-links { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; }
+    nav a, footer a { display: inline-flex; align-items: center; min-height: 44px; }
+    .languages [aria-current="page"] { color: var(--ink); text-decoration: none; }
+    .downloads { list-style: none; padding: 0; }
+    .downloads li { border-bottom: 1px solid var(--line); padding: .6rem 0; }
+    .downloads a { display: flex; align-items: center; min-height: 44px; font-weight: 600; }
+    .downloads span { display: block; font-size: .9rem; }
+    summary { cursor: pointer; min-height: 44px; padding: .6rem 0; color: var(--ink); }
+    footer { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+<main>
+  <header><img src="favicon.svg" alt="">NightPath</header>
+  <nav class="languages" aria-label="Language"><a href="?lang=en" lang="en" aria-current="page">English</a><a href="?lang=es" lang="es">Español</a><a href="?lang=ca" lang="ca">Català</a></nav>
+  <article data-language="en">
+    <h1>Barcelona map data</h1>
+    <p>Explore the information behind NightPath’s Barcelona walks. Download the map, walking network, search catalogue and mapped lighting, cameras and places.</p>
+    <nav class="page-links" aria-label="Help and privacy"><a href="support.html?lang=en">Get help</a><a href="privacy.html?lang=en">Privacy policy</a></nav>
+    <h2>Download the data</h2>
+    <p>These are data files for reuse, not an app installer. Download all ten files for the complete database.</p>
+    <ul class="downloads"><li><a href="maps/barcelona.pmtiles" download>Map</a><span>PMTiles · 28.5 MB</span></li>
+<li><a href="data/barcelona/graph.json.gzip" download>Walking network</a><span>JSON · Gzip · 21.1 MB</span></li>
+<li><a href="data/barcelona/search.json.gzip" download>Places and addresses</a><span>JSON · Gzip · 6.8 MB</span></li>
+<li><a href="data/barcelona/lighting.json.gzip" download>Street lighting</a><span>JSON · Gzip · 1.4 MB</span></li>
+<li><a href="data/barcelona/cameras.json.gzip" download>Cameras</a><span>JSON · Gzip · 17 KB</span></li>
+<li><a href="data/barcelona/places24h-20261209.json.gzip" download>24-hour places</a><span>JSON · Gzip · 24 KB</span></li>
+<li><a href="data/barcelona/transit.json" download>Stations and lines</a><span>JSON · 33 KB</span></li>
+<li><a href="data/barcelona/summary.json" download>Data summary and dates</a><span>JSON · 18 KB</span></li>
+<li><a href="data/barcelona/manifest.json" download>Data version and file paths</a><span>JSON · 1 KB</span></li>
+<li><a href="data/barcelona/place-import-report.json" download>Place import details</a><span>JSON · 4 KB</span></li></ul>
+    <h2>Sources and reuse</h2>
+    <p>Map data © OpenStreetMap contributors, under the <a href="licenses/ODbL-1.0.txt">Open Database Licence (ODbL 1.0)</a>. Source of the data: <a href="https://opendata-ajuntament.barcelona.cat/">Barcelona City Council</a>, under <a href="licenses/CC-BY-4.0.txt">CC BY 4.0</a>. Each record keeps its own source.</p>
+    <p>Modifications by NightPath: clipped municipal data to the Barcelona coverage area, grouped nearby camera records, and selected 140 of 68,024 premises as 24-hour places.</p>
+    <p>You may reuse the files under these licences, including their attribution and share-alike requirements where applicable. <a href="NOTICE.txt">Read the attribution, original source dates and limitations</a>.</p>
+    <p>Mapped information does not confirm that lights or cameras are working, or that a place is open or accessible. It is not a safety guarantee.</p>
+    <details><summary>File formats and verification</summary>
+      <p>The map is a PMTiles v3 archive. Other files contain JSON; “Gzip” means it is compressed. <a href="README.md">The technical readme</a> explains how to open and verify them.</p>
+      <nav class="page-links" aria-label="Verification files"><a href="inventory.json" download>File inventory and source details</a><a href="SHA256SUMS" download>SHA-256 checksums</a><a href="data/NOTICE.txt">App data notice</a></nav>
+    </details>
+    <footer><a href="mailto:nightpathapp@gmail.com">Contact NightPath</a></footer>
+  </article>
+  <article data-language="es" hidden>
+    <h1>Datos del mapa de Barcelona</h1>
+    <p>Consulta la información que usa NightPath para los paseos por Barcelona. Descarga el mapa, la red peatonal, el catálogo de búsqueda y los registros de alumbrado, cámaras y lugares.</p>
+    <nav class="page-links" aria-label="Ayuda y privacidad"><a href="support.html?lang=es">Obtener ayuda</a><a href="privacy.html?lang=es">Política de privacidad</a></nav>
+    <h2>Descarga los datos</h2>
+    <p>Son archivos de datos para reutilizar, no un instalador de la app. Descarga los diez archivos para obtener la base de datos completa.</p>
+    <ul class="downloads"><li><a href="maps/barcelona.pmtiles" download>Mapa</a><span>PMTiles · 28,5 MB</span></li>
+<li><a href="data/barcelona/graph.json.gzip" download>Red peatonal</a><span>JSON · Gzip · 21,1 MB</span></li>
+<li><a href="data/barcelona/search.json.gzip" download>Lugares y direcciones</a><span>JSON · Gzip · 6,8 MB</span></li>
+<li><a href="data/barcelona/lighting.json.gzip" download>Alumbrado</a><span>JSON · Gzip · 1,4 MB</span></li>
+<li><a href="data/barcelona/cameras.json.gzip" download>Cámaras</a><span>JSON · Gzip · 17 KB</span></li>
+<li><a href="data/barcelona/places24h-20261209.json.gzip" download>Lugares de 24 horas</a><span>JSON · Gzip · 24 KB</span></li>
+<li><a href="data/barcelona/transit.json" download>Estaciones y líneas</a><span>JSON · 33 KB</span></li>
+<li><a href="data/barcelona/summary.json" download>Resumen y fechas de los datos</a><span>JSON · 18 KB</span></li>
+<li><a href="data/barcelona/manifest.json" download>Versión y rutas de los archivos</a><span>JSON · 1 KB</span></li>
+<li><a href="data/barcelona/place-import-report.json" download>Detalles de los lugares importados</a><span>JSON · 4 KB</span></li></ul>
+    <h2>Fuentes y reutilización</h2>
+    <p>Datos cartográficos © colaboradores de OpenStreetMap, bajo la <a href="licenses/ODbL-1.0.txt">Open Database Licence (ODbL 1.0)</a>. Fuente de los datos: <a href="https://opendata-ajuntament.barcelona.cat/">Ayuntamiento de Barcelona</a>, bajo <a href="licenses/CC-BY-4.0.txt">CC BY 4.0</a>. Cada registro conserva su propia fuente.</p>
+    <p>Modificaciones de NightPath: recorte de los datos municipales al área cubierta en Barcelona, agrupación de cámaras próximas y selección de 140 de los 68.024 locales como lugares de 24 horas.</p>
+    <p>Puedes reutilizar los archivos conforme a estas licencias, incluidos los requisitos de atribución y de compartir bajo la misma licencia cuando correspondan. <a href="NOTICE.txt">Consulta la atribución, las fechas originales y las limitaciones</a>.</p>
+    <p>Los registros del mapa no confirman que las luces o cámaras funcionen, ni que un lugar esté abierto o sea accesible. No son una garantía de seguridad.</p>
+    <details><summary>Formatos y verificación de archivos</summary>
+      <p>El mapa es un archivo PMTiles v3. Los demás archivos contienen JSON; «Gzip» indica que están comprimidos. <a href="README.md">El documento técnico</a> explica cómo abrirlos y verificarlos.</p>
+      <nav class="page-links" aria-label="Archivos de verificación"><a href="inventory.json" download>Inventario de archivos y fuentes</a><a href="SHA256SUMS" download>Sumas de verificación SHA-256</a><a href="data/NOTICE.txt">Aviso de datos de la app</a></nav>
+    </details>
+    <footer><a href="mailto:nightpathapp@gmail.com">Contactar con NightPath</a></footer>
+  </article>
+  <article data-language="ca" hidden>
+    <h1>Dades del mapa de Barcelona</h1>
+    <p>Consulta la informació que NightPath fa servir per als passeigs per Barcelona. Descarrega el mapa, la xarxa de vianants, el catàleg de cerca i els registres d’enllumenat, càmeres i llocs.</p>
+    <nav class="page-links" aria-label="Ajuda i privacitat"><a href="support.html?lang=ca">Obtenir ajuda</a><a href="privacy.html?lang=ca">Política de privacitat</a></nav>
+    <h2>Descarrega les dades</h2>
+    <p>Són fitxers de dades per reutilitzar, no un instal·lador de l’app. Descarrega els deu fitxers per obtenir la base de dades completa.</p>
+    <ul class="downloads"><li><a href="maps/barcelona.pmtiles" download>Mapa</a><span>PMTiles · 28,5 MB</span></li>
+<li><a href="data/barcelona/graph.json.gzip" download>Xarxa de vianants</a><span>JSON · Gzip · 21,1 MB</span></li>
+<li><a href="data/barcelona/search.json.gzip" download>Llocs i adreces</a><span>JSON · Gzip · 6,8 MB</span></li>
+<li><a href="data/barcelona/lighting.json.gzip" download>Enllumenat</a><span>JSON · Gzip · 1,4 MB</span></li>
+<li><a href="data/barcelona/cameras.json.gzip" download>Càmeres</a><span>JSON · Gzip · 17 KB</span></li>
+<li><a href="data/barcelona/places24h-20261209.json.gzip" download>Llocs de 24 hores</a><span>JSON · Gzip · 24 KB</span></li>
+<li><a href="data/barcelona/transit.json" download>Estacions i línies</a><span>JSON · 33 KB</span></li>
+<li><a href="data/barcelona/summary.json" download>Resum i dates de les dades</a><span>JSON · 18 KB</span></li>
+<li><a href="data/barcelona/manifest.json" download>Versió i rutes dels fitxers</a><span>JSON · 1 KB</span></li>
+<li><a href="data/barcelona/place-import-report.json" download>Detalls dels llocs importats</a><span>JSON · 4 KB</span></li></ul>
+    <h2>Fonts i reutilització</h2>
+    <p>Dades cartogràfiques © col·laboradors d’OpenStreetMap, sota la <a href="licenses/ODbL-1.0.txt">Open Database Licence (ODbL 1.0)</a>. Font de les dades: <a href="https://opendata-ajuntament.barcelona.cat/">Ajuntament de Barcelona</a>, sota <a href="licenses/CC-BY-4.0.txt">CC BY 4.0</a>. Cada registre conserva la seva pròpia font.</p>
+    <p>Modificacions de NightPath: retall de les dades municipals a l’àrea coberta de Barcelona, agrupació de càmeres properes i selecció de 140 dels 68.024 locals com a llocs de 24 hores.</p>
+    <p>Pots reutilitzar els fitxers segons aquestes llicències, inclosos els requisits d’atribució i de compartir sota la mateixa llicència quan correspongui. <a href="NOTICE.txt">Consulta l’atribució, les dates originals i les limitacions</a>.</p>
+    <p>Els registres del mapa no confirmen que els llums o les càmeres funcionin, ni que un lloc sigui obert o accessible. No són una garantia de seguretat.</p>
+    <details><summary>Formats i verificació dels fitxers</summary>
+      <p>El mapa és un arxiu PMTiles v3. Els altres fitxers contenen JSON; «Gzip» indica que estan comprimits. <a href="README.md">El document tècnic</a> explica com obrir-los i verificar-los.</p>
+      <nav class="page-links" aria-label="Fitxers de verificació"><a href="inventory.json" download>Inventari de fitxers i fonts</a><a href="SHA256SUMS" download> Sumes de verificació SHA-256</a><a href="data/NOTICE.txt">Avís de dades de l’app</a></nav>
+    </details>
+    <footer><a href="mailto:nightpathapp@gmail.com">Contactar amb NightPath</a></footer>
+  </article>
+</main>
+</body>
+</html>
